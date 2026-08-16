@@ -5,8 +5,8 @@
    </description>
    <platform os="all" arch="all" version="1.9.4:1.9.9999">
 
-      <package fileName="mk_color_range_selection_v1.0.zip" 
-               sha1="005f0d74b2ef7f4be941347c057d2de86a7839ed" 
+      <package fileName="mk_color_range_selection_v1.1.zip" 
+               sha1="bcbcef9bf9c4d599f4ede1363430b02b3d5ad440" 
                type="script" 
                releaseDate="20260727">
          <title>
@@ -17,8 +17,8 @@
          </description>
       </package>
 
-      <package fileName="mk_star_reduction_v1.1.zip" 
-               sha1="9d9955a9eba37fb0662b6dc24fe95d18dfa88c6d" 
+      <package fileName="mk_star_reduction_v1.2.zip" 
+               sha1="a2624e03fdd80a24fdf3acef478eae9127589108" 
                type="script" 
                releaseDate="20260727">
          <title>
@@ -30,7 +30,7 @@
       </package>
 
 <package fileName="mk_colorize_by_mask_v1.0.zip" 
-         sha1="9d236ac05d5232dbb3ecd8718e04892eeae02992" 
+         sha1="b2d47a50da6be27c1fbb9f104982ab6e8da665ec" 
          type="script" 
          releaseDate="20260728">
          <title>
