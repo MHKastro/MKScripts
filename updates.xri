@@ -29,29 +29,29 @@
          </description>
       </package>
 
-<package fileName="mk_colorize_by_mask_v1.0.zip" 
-         sha1="fd8569a3194a6aba33e5a05a7280bcbf63ae87a2" 
-         type="script" 
-         releaseDate="20260728">
+      <package fileName="mk_colorize_by_mask_v1.0.zip" 
+               sha1="fd8569a3194a6aba33e5a05a7280bcbf63ae87a2" 
+               type="script" 
+               releaseDate="20260728">
          <title>
             MK Colorize By Mask
          </title>
          <description>
             <p>Advanced Color Tinting tool designed for astrophotography. Features a dynamic HSV Color Map, precise 0-255 RGB numeric inputs, true Luminance Protection, Split-Toning, and multiple blend modes.</p>
          </description>
-</package>
+      </package>
 
-<package fileName="mk_local_brush_tools_v1.0" 
-         sha1="1c875a99b92fdd1d8bc54d318c658fb8df2ca0a9" 
-         type="script" 
-         releaseDate="20260822">
+      <package fileName="mk_local_brush_tools_v1.0.zip" 
+               sha1="1c875a99b92fdd1d8bc54d318c658fb8df2ca0a9" 
+               type="script" 
+               releaseDate="20260822">
          <title>
             MK Local Brush Tools
          </title>
          <description>
-            <p>Local Brush Tools provides interactive Dodge, Burn, and Sponge brushes for targeted brightness and saturation adjustments in PixInsight. It includes adjustable brush controls, tonal protection, before/after previewing, and stroke-based Undo/Redo.</p>
+            <p>Interactive Pixinsight script for localized Dodge, Burn, and Sponge brush editing.</p>
          </description>
-</package>
+      </package>
 
    </platform>
 </xri>
