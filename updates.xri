@@ -46,7 +46,7 @@
          type="script" 
          releaseDate="20260821">
          <title>
-            MK Brush Tools
+            MK Local Brush Tools
          </title>
          <description>
             <p>Local Brush Tools provides interactive Dodge, Burn, and Sponge brushes for targeted brightness and saturation adjustments in PixInsight. It includes adjustable brush controls, tonal protection, before/after previewing, and stroke-based Undo/Redo.</p>
