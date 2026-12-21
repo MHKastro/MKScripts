@@ -17,10 +17,10 @@
          </description>
       </package>
 
-      <package fileName="mk_star_reduction_v1.3.zip" 
-               sha1="0a2f2ac7c4458561358262b9325e60a48cc36920" 
+      <package fileName="mk_star_reduction_v1.4.zip" 
+               sha1="93c321bc00751df6765135c18ac4a9da68fa0bad" 
                type="script" 
-               releaseDate="20260727">
+               releaseDate="20261221">
          <title>
             MK Star Reduction
          </title>
